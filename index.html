@@ -556,7 +556,7 @@ body {
         </div>
 
         <div class="mode-description" id="descriptionMode">
-            Connexion filaire par câble USB
+            Connexion filaire par cÃ¢ble USB
         </div>
 
     </div>
@@ -608,7 +608,7 @@ body {
         <button class="touche" data-chiffre="1" disabled>1</button>
         <button class="touche" data-chiffre="2" disabled>2</button>
         <button class="touche" data-chiffre="3" disabled>3</button>
-        <button class="touche action" id="retour" disabled>←</button>
+        <button class="touche action" id="retour" disabled>â†</button>
 
         <button class="touche" data-chiffre="4" disabled>4</button>
         <button class="touche" data-chiffre="5" disabled>5</button>
@@ -620,7 +620,7 @@ body {
         <button class="touche" data-chiffre="9" disabled>9</button>
 
         <button class="touche envoyer" id="envoyer" disabled>
-            <span class="icone-envoi">➤</span>
+            <span class="icone-envoi">âž¤</span>
             ENVOYER
         </button>
 
@@ -636,14 +636,14 @@ body {
     </button>
 
 
-    <!-- TELECHARGEMENT Lien vers la page à modifier -->
+    <!-- TELECHARGEMENT Lien vers la page Ã  modifier -->
 
     <a class="telecharger-code"
        href="https://drive.google.com/uc?export=download&id=1sRKAHCDoUSd5fiGIwbgIBotS-tTrCqxg"
        target="_blank"
        rel="noopener noreferrer">
 
-        Télécharger les fichiers .hex pour la carte
+        TÃ©lÃ©charger les fichiers .hex pour la carte
 
     </a>
 
@@ -816,7 +816,7 @@ function changerMode(nouveauMode) {
 
     descriptionMode.textContent = bluetooth
         ? "Connexion sans fil par Bluetooth"
-        : "Connexion filaire par câble USB";
+        : "Connexion filaire par cÃ¢ble USB";
 
     afficherMessage(
         bluetooth
@@ -1192,7 +1192,7 @@ async function envoyerCode(valeur) {
         }
 
         afficherMessage(
-            "Code envoye : " + valeur + " (" + mode + ")",
+            "Code envoye" ,
             "succes"
         );
 
@@ -1260,7 +1260,7 @@ boutonEnvoyer.onclick = async function() {
 
 boutonFermer.onclick = async function() {
 
-    await envoyerCode("0000");
+    await envoyerCode("1234");
 
 };
 
